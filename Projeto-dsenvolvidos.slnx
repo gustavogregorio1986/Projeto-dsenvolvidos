@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Hello-world/Hello-world.csproj" />
+  <Project Path="Numbers/Numbers.csproj" />
+  <Project Path="Numbers1/Numbers1.csproj" />
+</Solution>
