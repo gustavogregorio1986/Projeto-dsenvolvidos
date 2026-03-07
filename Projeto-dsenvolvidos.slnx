@@ -1,7 +1,10 @@
 <Solution>
   <Project Path="Branches-loops/Branches-loops.csproj" Id="37b697f9-aa27-4860-a8b0-b85dd0cc5ced" />
   <Project Path="condicao/condicao.csproj" Id="44a96fb7-ad09-4918-b801-7a73279499b1" />
+  <Project Path="DevOO/DevOO.csproj" Id="914627ef-748b-42a9-80a1-b5c7533ee3ba" />
   <Project Path="Hello-world/Hello-world.csproj" />
+  <Project Path="heranca/heranca.csproj" Id="f917d6b9-d804-422b-a353-18ae8b001d78" />
+  <Project Path="Listas/Listas.csproj" Id="b89b5975-7c56-4f72-acec-d05ed28b5367" />
   <Project Path="Numbers/Numbers.csproj" />
   <Project Path="Numbers1/Numbers1.csproj" />
   <Project Path="Tuples/Tuples.csproj" />
